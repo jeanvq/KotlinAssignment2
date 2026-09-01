@@ -6,10 +6,6 @@ plugins {
 group = "com.example"
 version = "1.0"
 
-kotlin {
-    jvmToolchain(17)
-}
-
 sourceSets {
     main {
         kotlin.srcDirs("src/main/java")
